@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Krótka ankieta o postaciach z Lobotomy Corporation.">
+    <meta name="keywords" content="ankieta, sephirothy, Lobotomy Corporation">
+    <meta name="author" content="Imię Nazwisko">
+    <title>Ankieta – 7 sephirothów</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="strona bez-bocznego">
+        <header class="logo-blok">
+            <div class="logo">
+                <img src="media/zdjecia/logo.png" alt="Logo Lobotomy Corporation">
+                <h1>7 sephirothów</h1>
+            </div>
+        </header>
+        <nav class="menu">
+            <input type="checkbox" id="menu-przelacznik" class="menu-przelacznik">
+            <label for="menu-przelacznik" class="menu-przycisk">&#9776; Menu</label>
+            <ul class="menu-lista">
+                <li><a href="index.html">Strona główna</a></li>
+                <li><a href="postacie.html">Opisy postaci</a></li>
+                <li><a href="ankieta.html" class="aktywna">Ankieta</a></li>
+            </ul>
+        </nav>
+        <main class="tresc">
+            <section class="sekcja">
+                <h2>Ankieta</h2>
+                <form action="ankieta.html" method="get">
+                    <label for="nick">Imię lub pseudonim:</label>
+                    <input type="text" id="nick" name="nick">
+                    <fieldset>
+                        <legend>Czy grałeś w Lobotomy Corporation?</legend>
+                        <label><input type="radio" name="gral" value="tak" checked> Tak</label>
+                        <label><input type="radio" name="gral" value="nie"> Nie</label>
+                    </fieldset>
+                    <label for="ulubiona">Ulubiona postać:</label>
+                    <select id="ulubiona" name="ulubiona">
+                        <option value="malkuth">Malkuth</option>
+                        <option value="netzach">Netzach</option>
+                        <option value="tiphereth">Tiphereth</option>
+                        <option value="gebura">Gebura</option>
+                        <option value="binah">Binah</option>
+                        <option value="hokma">Hokma</option>
+                        <option value="angela">Angela</option>
+                    </select>
+                    <p>
+                        <button type="submit">Wyślij</button>
+                        <button type="reset">Wyczyść</button>
+                    </p>
+                </form>
+            </section>
+        </main>
+        <footer class="stopka">
+            <p>Imię Nazwisko, klasa 3A</p>
+        </footer>
+    </div>
+</body>
+</html>
